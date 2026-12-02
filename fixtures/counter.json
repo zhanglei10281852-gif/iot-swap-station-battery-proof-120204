@@ -199,5 +199,32 @@
       "cell": "n2",
       "reducedDuctSlots": 1
     }
+  ],
+  "accepted": [
+    {
+      "ticket": "w-r2",
+      "rider": "r2",
+      "earliest": 460,
+      "latest": 800,
+      "offeredPack": "F-801"
+    },
+    {
+      "ticket": "w-r9",
+      "rider": "r9",
+      "earliest": 480,
+      "latest": 880,
+      "offeredPack": "F-922"
+    }
+  ],
+  "conditioning": [
+    {
+      "cell": "s2",
+      "pack": "F-540",
+      "family": "Flex",
+      "version": 4,
+      "soc": 93,
+      "start": 570,
+      "tempTargetC": 26
+    }
   ]
 }

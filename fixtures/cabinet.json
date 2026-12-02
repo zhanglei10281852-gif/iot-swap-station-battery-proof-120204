@@ -29,6 +29,11 @@
       "id": "s1",
       "duct": "south",
       "evidence": "closed-contact"
+    },
+    {
+      "id": "s2",
+      "duct": "south",
+      "evidence": "bms-binding"
     }
   ],
   "families": [
