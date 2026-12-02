@@ -1,0 +1,74 @@
+{
+  "ducts": [
+    {
+      "id": "north",
+      "conditioningSlots": 2
+    },
+    {
+      "id": "south",
+      "conditioningSlots": 1
+    }
+  ],
+  "cells": [
+    {
+      "id": "n1",
+      "duct": "north",
+      "evidence": "closed-contact"
+    },
+    {
+      "id": "n2",
+      "duct": "north",
+      "evidence": "bms-binding"
+    },
+    {
+      "id": "n3",
+      "duct": "north",
+      "evidence": "bms-binding"
+    },
+    {
+      "id": "s1",
+      "duct": "south",
+      "evidence": "closed-contact"
+    }
+  ],
+  "families": [
+    {
+      "family": "E40",
+      "vehicleFamilies": [
+        "M2",
+        "M2L"
+      ],
+      "connector": "spade",
+      "versions": [
+        1,
+        2
+      ],
+      "minSoc": 85,
+      "tempBandC": [
+        15,
+        35
+      ],
+      "dwellSeconds": 420,
+      "maxGapSeconds": 100
+    },
+    {
+      "family": "Flex",
+      "vehicleFamilies": [
+        "M2L",
+        "R4"
+      ],
+      "connector": "blind",
+      "versions": [
+        3,
+        4
+      ],
+      "minSoc": 90,
+      "tempBandC": [
+        18,
+        32
+      ],
+      "dwellSeconds": 300,
+      "maxGapSeconds": 85
+    }
+  ]
+}

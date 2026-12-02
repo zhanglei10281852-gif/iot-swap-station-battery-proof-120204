@@ -1,0 +1,203 @@
+{
+  "shiftStart": "2026-12-01T23:00:00+08:00",
+  "waiting": [
+    {
+      "rider": "r2",
+      "vehicleFamily": "M2L",
+      "connectorOptions": [
+        "spade",
+        "blind"
+      ],
+      "startT": 460,
+      "endT": 800
+    },
+    {
+      "rider": "r9",
+      "vehicleFamily": "R4",
+      "connectorOptions": [
+        "blind"
+      ],
+      "startT": 480,
+      "endT": 880
+    }
+  ],
+  "stock": [
+    {
+      "pack": "E-451",
+      "family": "E40",
+      "cell": "n1",
+      "version": 2,
+      "soc": 91
+    },
+    {
+      "pack": "F-801",
+      "family": "Flex",
+      "cell": "n2",
+      "version": 3,
+      "soc": 97
+    },
+    {
+      "pack": "F-922",
+      "family": "Flex",
+      "cell": "n3",
+      "version": 4,
+      "soc": 93
+    }
+  ],
+  "contacts": [
+    {
+      "at": 0,
+      "cell": "n1",
+      "seq": 61,
+      "kind": "closed",
+      "pack": "E-451"
+    },
+    {
+      "at": 30,
+      "cell": "n2",
+      "seq": 78,
+      "kind": "bound",
+      "pack": "F-801"
+    },
+    {
+      "at": 30,
+      "cell": "n3",
+      "seq": 12,
+      "kind": "bound",
+      "pack": "F-922"
+    },
+    {
+      "at": 415,
+      "cell": "n1",
+      "seq": 62,
+      "kind": "opened"
+    },
+    {
+      "at": 439,
+      "cell": "n1",
+      "seq": 63,
+      "kind": "closed",
+      "pack": "E-451"
+    },
+    {
+      "at": 523,
+      "cell": "s1",
+      "seq": 91,
+      "kind": "closed",
+      "pack": "E-117",
+      "ticket": "w-r2"
+    }
+  ],
+  "thermometers": [
+    {
+      "pack": "E-451",
+      "cell": "n1",
+      "series": [
+        [
+          60,
+          27
+        ],
+        [
+          140,
+          26
+        ],
+        [
+          220,
+          26
+        ],
+        [
+          300,
+          26
+        ],
+        [
+          380,
+          27
+        ],
+        [
+          460,
+          27
+        ]
+      ]
+    },
+    {
+      "pack": "F-801",
+      "cell": "n2",
+      "series": [
+        [
+          100,
+          31
+        ],
+        [
+          170,
+          31
+        ],
+        [
+          245,
+          30
+        ],
+        [
+          310,
+          29
+        ],
+        [
+          380,
+          29
+        ],
+        [
+          450,
+          30
+        ],
+        [
+          510,
+          31
+        ]
+      ]
+    },
+    {
+      "pack": "F-922",
+      "cell": "n3",
+      "series": [
+        [
+          145,
+          32
+        ],
+        [
+          212,
+          31
+        ],
+        [
+          282,
+          30
+        ],
+        [
+          351,
+          28
+        ],
+        [
+          419,
+          27
+        ],
+        [
+          487,
+          26
+        ]
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "seenAt": 540,
+      "effectiveAt": 497,
+      "kind": "heat-warning",
+      "pack": "F-801",
+      "source": "vehicle"
+    },
+    {
+      "seenAt": 560,
+      "effectiveAt": 503,
+      "kind": "isolate-cell",
+      "cell": "n2",
+      "reducedDuctSlots": 1
+    }
+  ]
+}
