@@ -10,6 +10,8 @@
 
 ## 资料
 
-`fixtures/cabinet.json`、`fixtures/counter.json`。
+`fixtures/cabinet.json`、`fixtures/counter.json`、`fixtures/transfer-chain.json`。
 
 柜位 n1、s1 走触点协议，n2、n3 走 BMS 绑定协议。柜控序号按柜位产生；触点流里 opened 不带包号，closed 含该次读到的铭牌。thermometers 里的时间为站钟相对秒，同一序列按采集时间排列。watch 里 seenAt 是站控收到人工复核记录的时间，effectiveAt 是实际发生的时间，isolate-cell 的 reducedDuctSlots 指风道降至的可并行舱数。资料里的还入票号只用于把一次实物观测关联到当班业务。
+
+transfer-chain.json 记录三站、车格和包的交割。探头 pack 可归到具体包芯，case 只观测运输格。seal、box、pack 是不同读头的标识。seenAt 指接收时刻，实际发生时间用 eventAt。

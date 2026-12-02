@@ -24,3 +24,11 @@ test('晚到温度告警和已观察到的还入事件各有自己的时间', ()
   assert(heat.effectiveAt < intake.at && intake.at < heat.seenAt);
   assert(shift.stock.some(p => p.pack === heat.pack));
 });
+const extra = await read('transfer-chain.json');
+test('附加运行资料中的设备和时间可相互核对', () => {
+  const box = extra.events.find(event => event.kind === 'box-read' && event.box === 'BX9');
+  const pack = extra.events.find(event => event.kind === 'pack-read' && event.box === box.box);
+  assert.equal(box.pack, undefined);
+  assert(box.seenAt < pack.seenAt);
+  assert(extra.stations.some(site => site.id === pack.station && site.cells.includes(pack.cell)));
+});

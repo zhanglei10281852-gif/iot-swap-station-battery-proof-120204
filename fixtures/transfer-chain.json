@@ -1,0 +1,157 @@
+{
+  "stations": [
+    {
+      "id": "north",
+      "cabinet": "cabinet.json"
+    },
+    {
+      "id": "annex",
+      "slots": 1,
+      "cells": [
+        "a7",
+        "a8"
+      ]
+    },
+    {
+      "id": "south",
+      "slots": 2,
+      "cells": [
+        "s7",
+        "s8"
+      ]
+    }
+  ],
+  "truck": {
+    "slots": [
+      {
+        "id": "t1",
+        "families": [
+          "Flex"
+        ],
+        "bandC": [
+          18,
+          30
+        ],
+        "maxHold": 320,
+        "probe": "pack"
+      },
+      {
+        "id": "t2",
+        "families": [
+          "Flex",
+          "E40"
+        ],
+        "bandC": [
+          14,
+          33
+        ],
+        "maxHold": 280,
+        "probe": "case"
+      }
+    ],
+    "legs": [
+      [
+        "north",
+        "annex",
+        90,
+        120
+      ],
+      [
+        "annex",
+        "south",
+        120,
+        190
+      ],
+      [
+        "north",
+        "south",
+        230,
+        370
+      ]
+    ]
+  },
+  "holds": [
+    {
+      "ticket": "w-r2",
+      "site": "north",
+      "family": "M2L",
+      "window": [
+        460,
+        800
+      ]
+    },
+    {
+      "ticket": "w-a9",
+      "site": "annex",
+      "family": "R4",
+      "window": [
+        590,
+        940
+      ]
+    },
+    {
+      "ticket": "w-s2",
+      "site": "south",
+      "family": "M2L",
+      "window": [
+        740,
+        1020
+      ]
+    }
+  ],
+  "events": [
+    {
+      "seenAt": 490,
+      "eventAt": 488,
+      "kind": "load",
+      "slot": "t1",
+      "box": "BX9",
+      "pack": "F-T39"
+    },
+    {
+      "seenAt": 498,
+      "eventAt": 495,
+      "kind": "load",
+      "slot": "t2",
+      "box": "BX2",
+      "pack": "E-T11"
+    },
+    {
+      "seenAt": 560,
+      "eventAt": 560,
+      "kind": "offline"
+    },
+    {
+      "seenAt": 622,
+      "eventAt": 610,
+      "kind": "box-read",
+      "station": "annex",
+      "box": "BX2",
+      "seal": "PS2"
+    },
+    {
+      "seenAt": 666,
+      "eventAt": 655,
+      "kind": "probe-gap",
+      "slot": "t1",
+      "seconds": 97
+    },
+    {
+      "seenAt": 790,
+      "eventAt": 761,
+      "kind": "box-read",
+      "station": "south",
+      "box": "BX9",
+      "seal": "PS9"
+    },
+    {
+      "seenAt": 844,
+      "eventAt": 835,
+      "kind": "pack-read",
+      "station": "south",
+      "box": "BX9",
+      "pack": "F-T39",
+      "cell": "s7"
+    }
+  ]
+}
